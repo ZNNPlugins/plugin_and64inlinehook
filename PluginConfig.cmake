@@ -1,0 +1,8 @@
+set(PLUGIN_ID "and64inlinehook")
+set(PLUGIN_NAME "And64InlineHook")
+set(PLUGIN_ABIS arm64-v8a)
+set(PLUGIN_KINDS inline)
+set(PLUGIN_REPOSITORY "" CACHE STRING "Public repository URL of this plugin, optionally ending in .git")
+set(PLUGIN_UPDATE_URL "" CACHE STRING "Optional Magisk-compatible update JSON URL")
+set(ZNN_CARGO_JOBS 4 CACHE STRING "Parallel jobs for Rust or Frida dependencies")
+set(PLUGIN_LICENSE "GPL-3.0-or-later AND LicenseRef-DCLPL-2.0")
