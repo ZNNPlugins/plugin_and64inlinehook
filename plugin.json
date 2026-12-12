@@ -1,0 +1,11 @@
+{
+  "id": "and64inlinehook",
+  "name": "And64InlineHook",
+  "abis": [
+    "arm64-v8a"
+  ],
+  "kinds": [
+    "inline"
+  ],
+  "backendAbi": 4
+}

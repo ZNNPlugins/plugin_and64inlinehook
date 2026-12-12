@@ -1,0 +1,3 @@
+[submodule "src/external/and64inlinehook"]
+	path = src/external/and64inlinehook
+	url = https://github.com/Rprop/And64InlineHook.git
