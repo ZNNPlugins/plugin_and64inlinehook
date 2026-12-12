@@ -1,0 +1,10 @@
+{
+  "changelog": "https://raw.githubusercontent.com/ZNNPlugins/plugin_and64inlinehook/refs/heads/update/changelog.md",
+  "libUrl": {
+    "arm64-v8a": {
+      "inline": "https://github.com/ZNNPlugins/plugin_and64inlinehook/releases/download/v0.1.0/libinline_and64inlinehook-arm64-v8a.so"
+    }
+  },
+  "version": "v0.1.0",
+  "versionCode": 4
+}
